@@ -1,0 +1,7 @@
+import Foundation
+
+/// Info.plist用の設定値
+/// 実際のXcodeプロジェクトでは、Info.plistに以下を追加する必要があります：
+/// - NSMicrophoneUsageDescription: マイクアクセスの説明
+/// - NSPhotoLibraryUsageDescription: 写真ライブラリアクセスの説明（必要に応じて）
+

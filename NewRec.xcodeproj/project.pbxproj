@@ -1,0 +1,1142 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04896C5DC4B87D2DB7EB5F23 /* TuistBundle+NewRec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 956444592257A7C156ECBA71 /* TuistBundle+NewRec.swift */; };
+		0C6A4D23BB2ADBF2E4ABF42E /* PlaybackEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0735CF959A5D31C9B5F27DCD /* PlaybackEngine.swift */; };
+		0DFF47064293B804C340BD10 /* RecordingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C424CBDC7FC7765459416B49 /* RecordingViewModel.swift */; };
+		117905B3F2ADF67422087B5D /* RecordingRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516FB8F7F7CADE1C56F26A21 /* RecordingRepository.swift */; };
+		1AD20B67BC5D568398BC8B1F /* CoreDataAccess.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 238D7F11E018CC206466505E /* CoreDataAccess.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1EB4C2FA150FA337F4B923AC /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D901A40BB73DFA3E3B32813 /* LibraryView.swift */; };
+		2A480B1ACA7283D8F51ACA18 /* PlaybackEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0735CF959A5D31C9B5F27DCD /* PlaybackEngine.swift */; };
+		2F461D2C982AF8B8ACF383C1 /* AudioEngineKit in Frameworks */ = {isa = PBXBuildFile; productRef = 2E0ADF028C5DC45417301039 /* AudioEngineKit */; };
+		424DD3FC4CEF0DF467E9F76E /* AudioEngineKit in Frameworks */ = {isa = PBXBuildFile; productRef = EBAEA70F71B6E36698733FF4 /* AudioEngineKit */; };
+		6EE2B0BCA6B30C4B42036838 /* Info.plist.template in Resources */ = {isa = PBXBuildFile; fileRef = E2584110B7BE1D7CD4CB7729 /* Info.plist.template */; };
+		84AEB108B7C78922872D5488 /* PlaybackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85E1B9C0800B6EDA415EBB91 /* PlaybackView.swift */; };
+		8A9A0D58E8249702E75B790C /* CoreAudioEngine.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8B64C58D042A04631A84ECC2 /* CoreAudioEngine.framework */; };
+		BFBD6916EEE63784D58C188B /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B297FA153078602D1C90B375 /* RecordingView.swift */; };
+		D85C774285CA89823B57392C /* NewRecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 295DD0B31E66F86F6F2C71E0 /* NewRecTests.swift */; };
+		E0E22BF176032A228DA4F58D /* AudioEngineKit in Frameworks */ = {isa = PBXBuildFile; productRef = 04BEC82ED80949F2CBE9E0BC /* AudioEngineKit */; };
+		E15AA38C11D4B18D94C6AC4D /* CoreDataAccess.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 238D7F11E018CC206466505E /* CoreDataAccess.framework */; };
+		E6E16BACAD0DECFF1F224390 /* NewRecUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2775C64C39FB335205491C /* NewRecUITests.swift */; };
+		E77F82068FF96AE1DFAF1CF9 /* NewRecApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 942AADC470F09E0194B9024E /* NewRecApp.swift */; };
+		EF479C7E2F2D4A304B7C2163 /* RecordingRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 516FB8F7F7CADE1C56F26A21 /* RecordingRepository.swift */; };
+		F7302771B8C4F55683D20C96 /* CoreAudioEngine.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 8B64C58D042A04631A84ECC2 /* CoreAudioEngine.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		FEFC63A56385AC7964553E43 /* LibraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE913EB613BA2A7BDEDFF4E4 /* LibraryViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4C11876882A1F7FAB45E13F9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EF645EB8CDA18CFBC5AD6942 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3C4E43F0F7BE8117AF5057AE;
+			remoteInfo = NewRec;
+		};
+		D5B803419ECD7BCEE1562F1B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EF645EB8CDA18CFBC5AD6942 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D831640B200E7E662D5694E6;
+			remoteInfo = CoreAudioEngine;
+		};
+		E9A7D911E9B1E01C309D3B35 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EF645EB8CDA18CFBC5AD6942 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3C4E43F0F7BE8117AF5057AE;
+			remoteInfo = NewRec;
+		};
+		F640D87AAF06E8246D85BD52 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EF645EB8CDA18CFBC5AD6942 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4BEF4DD54C9B3A45356FF95;
+			remoteInfo = CoreDataAccess;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1C15455B2F7A470917AF5EB6 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		22FF29B26B5883AE9FDE1CD4 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				F7302771B8C4F55683D20C96 /* CoreAudioEngine.framework in Embed Frameworks */,
+				1AD20B67BC5D568398BC8B1F /* CoreDataAccess.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		281A3D2D113E6FC5AB73CD63 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78B98F5BCFE1EE9420F1143A /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C0FD7DE811B75F8359F45200 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0735CF959A5D31C9B5F27DCD /* PlaybackEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackEngine.swift; sourceTree = "<group>"; };
+		238D7F11E018CC206466505E /* CoreDataAccess.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CoreDataAccess.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		295DD0B31E66F86F6F2C71E0 /* NewRecTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewRecTests.swift; sourceTree = "<group>"; };
+		5028BF56DB71650E7DEBA1BD /* NewRecTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "NewRecTests-Info.plist"; sourceTree = "<group>"; };
+		51571DAFC4EE69FA619BBF8C /* NewRecUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NewRecUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		516FB8F7F7CADE1C56F26A21 /* RecordingRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingRepository.swift; sourceTree = "<group>"; };
+		5BD91AE3A257E08953B662F5 /* CoreAudioEngine-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "CoreAudioEngine-Info.plist"; sourceTree = "<group>"; };
+		6DB6613F51539007B49BFE8D /* NewRec-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "NewRec-Info.plist"; sourceTree = "<group>"; };
+		7D901A40BB73DFA3E3B32813 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		85E1B9C0800B6EDA415EBB91 /* PlaybackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackView.swift; sourceTree = "<group>"; };
+		8924E6DDB488838F1E4C4497 /* AudioEngineKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = AudioEngineKit; path = Packages/AudioEngineKit; sourceTree = "<group>"; };
+		8B64C58D042A04631A84ECC2 /* CoreAudioEngine.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CoreAudioEngine.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		942AADC470F09E0194B9024E /* NewRecApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewRecApp.swift; sourceTree = "<group>"; };
+		956444592257A7C156ECBA71 /* TuistBundle+NewRec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistBundle+NewRec.swift"; sourceTree = "<group>"; };
+		9C2775C64C39FB335205491C /* NewRecUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewRecUITests.swift; sourceTree = "<group>"; };
+		9DD6AD00AEAEF159B0DB8FF3 /* NewRec.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NewRec.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B297FA153078602D1C90B375 /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		C424CBDC7FC7765459416B49 /* RecordingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingViewModel.swift; sourceTree = "<group>"; };
+		C79A6DDFD18946A54B5BBA02 /* CoreDataAccess-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "CoreDataAccess-Info.plist"; sourceTree = "<group>"; };
+		E2584110B7BE1D7CD4CB7729 /* Info.plist.template */ = {isa = PBXFileReference; path = Info.plist.template; sourceTree = "<group>"; };
+		E670DA8CD9D535B1B4AB514C /* NewRecUITests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "NewRecUITests-Info.plist"; sourceTree = "<group>"; };
+		F2BB8FCD5DF01CE827020F43 /* NewRecTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NewRecTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE913EB613BA2A7BDEDFF4E4 /* LibraryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0C1D32EC347918490FF5A481 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A9A0D58E8249702E75B790C /* CoreAudioEngine.framework in Frameworks */,
+				E15AA38C11D4B18D94C6AC4D /* CoreDataAccess.framework in Frameworks */,
+				2F461D2C982AF8B8ACF383C1 /* AudioEngineKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1AF094AF3641C26BB71785BC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				424DD3FC4CEF0DF467E9F76E /* AudioEngineKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA37B9AC0BA9E889473E0D4D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F450D28BD70E210D5DF32424 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AB021C832D71CDA6459AC4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0E22BF176032A228DA4F58D /* AudioEngineKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0873F4EBE5E8F9A66E23A87B /* DataAccess */ = {
+			isa = PBXGroup;
+			children = (
+				516FB8F7F7CADE1C56F26A21 /* RecordingRepository.swift */,
+			);
+			path = DataAccess;
+			sourceTree = "<group>";
+		};
+		08C3A14835475D2FDDA58C56 /* Project */ = {
+			isa = PBXGroup;
+			children = (
+				EB8384273B521C4A0BEABB20 /* App */,
+				EE5E481FE2A79911E9762569 /* Core */,
+				57D887C3F90ABEAAFABE5B75 /* Derived */,
+				C5EB64E06812265CEF80DD04 /* Tests */,
+			);
+			name = Project;
+			sourceTree = "<group>";
+		};
+		36412B14923E4A888C75A12A /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				956444592257A7C156ECBA71 /* TuistBundle+NewRec.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		3784073E0D51043A6AB1928E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8B64C58D042A04631A84ECC2 /* CoreAudioEngine.framework */,
+				238D7F11E018CC206466505E /* CoreDataAccess.framework */,
+				9DD6AD00AEAEF159B0DB8FF3 /* NewRec.app */,
+				F2BB8FCD5DF01CE827020F43 /* NewRecTests.xctest */,
+				51571DAFC4EE69FA619BBF8C /* NewRecUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		464385CB1A7DEABD881BDAAD /* AudioEngine */ = {
+			isa = PBXGroup;
+			children = (
+				0735CF959A5D31C9B5F27DCD /* PlaybackEngine.swift */,
+			);
+			path = AudioEngine;
+			sourceTree = "<group>";
+		};
+		514061DE81681A06D9B48683 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				9C2775C64C39FB335205491C /* NewRecUITests.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		57D887C3F90ABEAAFABE5B75 /* Derived */ = {
+			isa = PBXGroup;
+			children = (
+				671509CD1920FF363EFE3A68 /* InfoPlists */,
+				36412B14923E4A888C75A12A /* Sources */,
+			);
+			path = Derived;
+			sourceTree = "<group>";
+		};
+		671509CD1920FF363EFE3A68 /* InfoPlists */ = {
+			isa = PBXGroup;
+			children = (
+				5BD91AE3A257E08953B662F5 /* CoreAudioEngine-Info.plist */,
+				C79A6DDFD18946A54B5BBA02 /* CoreDataAccess-Info.plist */,
+				6DB6613F51539007B49BFE8D /* NewRec-Info.plist */,
+				5028BF56DB71650E7DEBA1BD /* NewRecTests-Info.plist */,
+				E670DA8CD9D535B1B4AB514C /* NewRecUITests-Info.plist */,
+			);
+			path = InfoPlists;
+			sourceTree = "<group>";
+		};
+		7AF3DAB922EA69B44D3576B6 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				7D901A40BB73DFA3E3B32813 /* LibraryView.swift */,
+				FE913EB613BA2A7BDEDFF4E4 /* LibraryViewModel.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		7D8EC8E26BA1EB64C2230FA2 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				8924E6DDB488838F1E4C4497 /* AudioEngineKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		B65ECE83AE5DD61976A59ECD /* Playback */ = {
+			isa = PBXGroup;
+			children = (
+				85E1B9C0800B6EDA415EBB91 /* PlaybackView.swift */,
+			);
+			path = Playback;
+			sourceTree = "<group>";
+		};
+		C5EB64E06812265CEF80DD04 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				514061DE81681A06D9B48683 /* UI */,
+				EF794C56AF5138685B042192 /* Unit */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		E2EEA27D10B686E6B419859F /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				7AF3DAB922EA69B44D3576B6 /* Library */,
+				B65ECE83AE5DD61976A59ECD /* Playback */,
+				F61E9EB30EA3DDDFF9B03546 /* Recording */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		E72113BBC246905071205626 = {
+			isa = PBXGroup;
+			children = (
+				3784073E0D51043A6AB1928E /* Products */,
+				08C3A14835475D2FDDA58C56 /* Project */,
+				7D8EC8E26BA1EB64C2230FA2 /* Packages */,
+			);
+			sourceTree = "<group>";
+		};
+		EB8384273B521C4A0BEABB20 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E2EEA27D10B686E6B419859F /* Features */,
+				EE8A6A1506DE537CAD86E060 /* Resources */,
+				942AADC470F09E0194B9024E /* NewRecApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		EE5E481FE2A79911E9762569 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				464385CB1A7DEABD881BDAAD /* AudioEngine */,
+				0873F4EBE5E8F9A66E23A87B /* DataAccess */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		EE8A6A1506DE537CAD86E060 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E2584110B7BE1D7CD4CB7729 /* Info.plist.template */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EF794C56AF5138685B042192 /* Unit */ = {
+			isa = PBXGroup;
+			children = (
+				295DD0B31E66F86F6F2C71E0 /* NewRecTests.swift */,
+			);
+			path = Unit;
+			sourceTree = "<group>";
+		};
+		F61E9EB30EA3DDDFF9B03546 /* Recording */ = {
+			isa = PBXGroup;
+			children = (
+				B297FA153078602D1C90B375 /* RecordingView.swift */,
+				C424CBDC7FC7765459416B49 /* RecordingViewModel.swift */,
+			);
+			path = Recording;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2C555E71A68A2676B1428DA4 /* NewRecTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 979838B2EA52448FA398221D /* Build configuration list for PBXNativeTarget "NewRecTests" */;
+			buildPhases = (
+				902169ACCB6F631EC62B4906 /* Sources */,
+				036E31D54CF600F9AC82F8B4 /* Resources */,
+				0C1D32EC347918490FF5A481 /* Frameworks */,
+				22FF29B26B5883AE9FDE1CD4 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C88AABC13C2DF4BC8A144BDC /* PBXTargetDependency */,
+				1A604B4868EEF2E1AEB1696C /* PBXTargetDependency */,
+				8A49506A41F3F65A88E27BA2 /* PBXTargetDependency */,
+			);
+			name = NewRecTests;
+			packageProductDependencies = (
+				2E0ADF028C5DC45417301039 /* AudioEngineKit */,
+			);
+			productName = NewRecTests;
+			productReference = F2BB8FCD5DF01CE827020F43 /* NewRecTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2E75D3748F037B36ED28DDFF /* NewRecUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D189D5E288B772773C0C0CF /* Build configuration list for PBXNativeTarget "NewRecUITests" */;
+			buildPhases = (
+				34BFFA6F561736D8C35D60C6 /* Sources */,
+				59BA779FA4950142A6478E77 /* Resources */,
+				DA37B9AC0BA9E889473E0D4D /* Frameworks */,
+				78B98F5BCFE1EE9420F1143A /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2C2B54D6506C358D4F48C079 /* PBXTargetDependency */,
+			);
+			name = NewRecUITests;
+			packageProductDependencies = (
+			);
+			productName = NewRecUITests;
+			productReference = 51571DAFC4EE69FA619BBF8C /* NewRecUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		3C4E43F0F7BE8117AF5057AE /* NewRec */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB0F555C0E7BEAA8D298BDA1 /* Build configuration list for PBXNativeTarget "NewRec" */;
+			buildPhases = (
+				C2CEAFC9D4494A686D015166 /* Sources */,
+				AE20013801549F305AF7F941 /* Resources */,
+				F6AB021C832D71CDA6459AC4 /* Frameworks */,
+				1C15455B2F7A470917AF5EB6 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NewRec;
+			packageProductDependencies = (
+				04BEC82ED80949F2CBE9E0BC /* AudioEngineKit */,
+			);
+			productName = NewRec;
+			productReference = 9DD6AD00AEAEF159B0DB8FF3 /* NewRec.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D831640B200E7E662D5694E6 /* CoreAudioEngine */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2231688C75170AAFC7F7385B /* Build configuration list for PBXNativeTarget "CoreAudioEngine" */;
+			buildPhases = (
+				387C6D939D3932C1E22EAD88 /* Sources */,
+				9C1443770B1F789E60C94B08 /* Resources */,
+				1AF094AF3641C26BB71785BC /* Frameworks */,
+				C0FD7DE811B75F8359F45200 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CoreAudioEngine;
+			packageProductDependencies = (
+				EBAEA70F71B6E36698733FF4 /* AudioEngineKit */,
+			);
+			productName = CoreAudioEngine;
+			productReference = 8B64C58D042A04631A84ECC2 /* CoreAudioEngine.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F4BEF4DD54C9B3A45356FF95 /* CoreDataAccess */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ABABD0E93D4B4C950CC3556C /* Build configuration list for PBXNativeTarget "CoreDataAccess" */;
+			buildPhases = (
+				02532B1D0424B6E312D4A8A7 /* Sources */,
+				93B076BC4C92BC81BB69C01D /* Resources */,
+				F450D28BD70E210D5DF32424 /* Frameworks */,
+				281A3D2D113E6FC5AB73CD63 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CoreDataAccess;
+			packageProductDependencies = (
+			);
+			productName = CoreDataAccess;
+			productReference = 238D7F11E018CC206466505E /* CoreDataAccess.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EF645EB8CDA18CFBC5AD6942 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				ORGANIZATIONNAME = com.newrec;
+				TargetAttributes = {
+					2C555E71A68A2676B1428DA4 = {
+						TestTargetID = 3C4E43F0F7BE8117AF5057AE;
+					};
+					2E75D3748F037B36ED28DDFF = {
+						TestTargetID = 3C4E43F0F7BE8117AF5057AE;
+					};
+				};
+			};
+			buildConfigurationList = 843EA1F7323F98A394BCC852 /* Build configuration list for PBXProject "NewRec" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E72113BBC246905071205626;
+			packageReferences = (
+				938C3E26451B1B622E232BCB /* XCLocalSwiftPackageReference "Packages/AudioEngineKit" */,
+			);
+			productRefGroup = 3784073E0D51043A6AB1928E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D831640B200E7E662D5694E6 /* CoreAudioEngine */,
+				F4BEF4DD54C9B3A45356FF95 /* CoreDataAccess */,
+				3C4E43F0F7BE8117AF5057AE /* NewRec */,
+				2C555E71A68A2676B1428DA4 /* NewRecTests */,
+				2E75D3748F037B36ED28DDFF /* NewRecUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		036E31D54CF600F9AC82F8B4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		59BA779FA4950142A6478E77 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		93B076BC4C92BC81BB69C01D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C1443770B1F789E60C94B08 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE20013801549F305AF7F941 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6EE2B0BCA6B30C4B42036838 /* Info.plist.template in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		02532B1D0424B6E312D4A8A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				117905B3F2ADF67422087B5D /* RecordingRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34BFFA6F561736D8C35D60C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6E16BACAD0DECFF1F224390 /* NewRecUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		387C6D939D3932C1E22EAD88 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C6A4D23BB2ADBF2E4ABF42E /* PlaybackEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		902169ACCB6F631EC62B4906 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D85C774285CA89823B57392C /* NewRecTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2CEAFC9D4494A686D015166 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1EB4C2FA150FA337F4B923AC /* LibraryView.swift in Sources */,
+				FEFC63A56385AC7964553E43 /* LibraryViewModel.swift in Sources */,
+				84AEB108B7C78922872D5488 /* PlaybackView.swift in Sources */,
+				BFBD6916EEE63784D58C188B /* RecordingView.swift in Sources */,
+				0DFF47064293B804C340BD10 /* RecordingViewModel.swift in Sources */,
+				E77F82068FF96AE1DFAF1CF9 /* NewRecApp.swift in Sources */,
+				2A480B1ACA7283D8F51ACA18 /* PlaybackEngine.swift in Sources */,
+				EF479C7E2F2D4A304B7C2163 /* RecordingRepository.swift in Sources */,
+				04896C5DC4B87D2DB7EB5F23 /* TuistBundle+NewRec.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1A604B4868EEF2E1AEB1696C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CoreDataAccess;
+			target = F4BEF4DD54C9B3A45356FF95 /* CoreDataAccess */;
+			targetProxy = F640D87AAF06E8246D85BD52 /* PBXContainerItemProxy */;
+		};
+		2C2B54D6506C358D4F48C079 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = NewRec;
+			target = 3C4E43F0F7BE8117AF5057AE /* NewRec */;
+			targetProxy = E9A7D911E9B1E01C309D3B35 /* PBXContainerItemProxy */;
+		};
+		8A49506A41F3F65A88E27BA2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = NewRec;
+			target = 3C4E43F0F7BE8117AF5057AE /* NewRec */;
+			targetProxy = 4C11876882A1F7FAB45E13F9 /* PBXContainerItemProxy */;
+		};
+		C88AABC13C2DF4BC8A144BDC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CoreAudioEngine;
+			target = D831640B200E7E662D5694E6 /* CoreAudioEngine */;
+			targetProxy = D5B803419ECD7BCEE1562F1B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B355EBBA6E8129E7FEF135D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		0D9372D5B37F096F6E337F26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/NewRecUITests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.newrec.app.uitests;
+				PRODUCT_NAME = NewRecUITests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NewRec;
+			};
+			name = Release;
+		};
+		1101C155531AE4A1237A61DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/CoreDataAccess-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.newrec.Core.DataAccess;
+				PRODUCT_NAME = CoreDataAccess;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		1D84508C68E084C18F5FCD62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/NewRec-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.newrec.app;
+				PRODUCT_NAME = NewRec;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3F79CCBE515D7900B476FB27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/NewRecTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.newrec.app.tests;
+				PRODUCT_NAME = NewRecTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NewRec.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NewRec";
+				TEST_TARGET_NAME = NewRec;
+			};
+			name = Debug;
+		};
+		6F73E0FD8AF30E72DCD16C00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/NewRecTests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.newrec.app.tests;
+				PRODUCT_NAME = NewRecTests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NewRec.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NewRec";
+				TEST_TARGET_NAME = NewRec;
+			};
+			name = Release;
+		};
+		7927D7EFF42B0E0CB6D836C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/CoreDataAccess-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.newrec.Core.DataAccess;
+				PRODUCT_NAME = CoreDataAccess;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		BEC6FDFFD0713722BA3B932E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C4EFB5A0D5CA46826ECCF3EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/CoreAudioEngine-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.newrec.Core.AudioEngine;
+				PRODUCT_NAME = CoreAudioEngine;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		D143E6A4E18719A05654D7C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Derived/InfoPlists/NewRecUITests-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.newrec.app.uitests;
+				PRODUCT_NAME = NewRecUITests;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
+				SWIFT_COMPILATION_MODE = singlefile;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NewRec;
+			};
+			name = Debug;
+		};
+		DCA070C38237E962EC313912 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "Derived/InfoPlists/NewRec-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.newrec.app;
+				PRODUCT_NAME = NewRec;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FB7FF19530761AE10F196318 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Derived/InfoPlists/CoreAudioEngine-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.newrec.Core.AudioEngine;
+				PRODUCT_NAME = CoreAudioEngine;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2231688C75170AAFC7F7385B /* Build configuration list for PBXNativeTarget "CoreAudioEngine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4EFB5A0D5CA46826ECCF3EB /* Debug */,
+				FB7FF19530761AE10F196318 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7D189D5E288B772773C0C0CF /* Build configuration list for PBXNativeTarget "NewRecUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D143E6A4E18719A05654D7C3 /* Debug */,
+				0D9372D5B37F096F6E337F26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		843EA1F7323F98A394BCC852 /* Build configuration list for PBXProject "NewRec" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B355EBBA6E8129E7FEF135D /* Debug */,
+				BEC6FDFFD0713722BA3B932E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		979838B2EA52448FA398221D /* Build configuration list for PBXNativeTarget "NewRecTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F79CCBE515D7900B476FB27 /* Debug */,
+				6F73E0FD8AF30E72DCD16C00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ABABD0E93D4B4C950CC3556C /* Build configuration list for PBXNativeTarget "CoreDataAccess" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7927D7EFF42B0E0CB6D836C2 /* Debug */,
+				1101C155531AE4A1237A61DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB0F555C0E7BEAA8D298BDA1 /* Build configuration list for PBXNativeTarget "NewRec" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D84508C68E084C18F5FCD62 /* Debug */,
+				DCA070C38237E962EC313912 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		938C3E26451B1B622E232BCB /* XCLocalSwiftPackageReference "Packages/AudioEngineKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/AudioEngineKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		04BEC82ED80949F2CBE9E0BC /* AudioEngineKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AudioEngineKit;
+		};
+		2E0ADF028C5DC45417301039 /* AudioEngineKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AudioEngineKit;
+		};
+		EBAEA70F71B6E36698733FF4 /* AudioEngineKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AudioEngineKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = EF645EB8CDA18CFBC5AD6942 /* Project object */;
+}

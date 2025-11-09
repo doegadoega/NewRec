@@ -45,17 +45,63 @@ docs/               # ドキュメント類
 
 詳細は [`docs/phase1_implementation_summary.md`](docs/phase1_implementation_summary.md) を参照してください。
 
+## 動作確認
+
+動作確認を開始するには、以下のいずれかの方法を使用してください：
+
+### 方法1: セットアップスクリプトを使用（推奨）
+
+```bash
+./setup.sh
+```
+
+### 方法2: Tuistを使用
+
+```bash
+brew install tuist
+tuist generate
+open NewRec.xcworkspace
+```
+
+### 方法3: 手動でXcodeプロジェクトを作成
+
+詳細は [`MANUAL_SETUP.md`](MANUAL_SETUP.md) を参照してください。
+
+**クイックスタートガイド**: [`QUICK_START.md`](QUICK_START.md)
+
 ## セットアップ
 
-詳細なセットアップ手順は [`SETUP.md`](SETUP.md) を参照してください。
-
 ### クイックスタート
+
+#### Xcodeプロジェクトを使用する場合
 
 1. Xcode 16.0以上をインストール
 2. `Package.swift`をXcodeプロジェクトに追加
 3. `Info.plist`に`NSMicrophoneUsageDescription`を追加
 4. Deployment TargetをiOS 18.5に設定
 5. ビルド＆実行
+
+#### Tuistを使用する場合（推奨）
+
+1. Tuistをインストール: `brew install tuist`
+2. プロジェクトを生成: `tuist generate`
+3. `NewRec.xcworkspace`を開く
+4. ビルド＆実行
+
+詳細は [`Tuist/README.md`](Tuist/README.md) を参照してください。
+
+### Cursor/VSCodeでの開発
+
+**CursorまたはVSCodeを使用する場合**は、[`.vscode/CURSOR_SETUP.md`](.vscode/CURSOR_SETUP.md)を参照してください。
+
+主な機能：
+- AI自動補完（Cursor Tab）
+- インライン編集（`Cmd+K`）
+- チャット機能（`Cmd+L`）
+- Sweetpadによるビルド・実行・デバッグ
+- SourceKit-LSP統合
+
+参考: [How to use Cursor for iOS development](https://dimillian.medium.com/how-to-use-cursor-for-ios-development-54b912c23941)
 
 ## 次のステップ
 

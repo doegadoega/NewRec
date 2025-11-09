@@ -17,14 +17,17 @@ public final class RecordingViewModel: ObservableObject {
     @Published public private(set) var inputLevel: Float = 0.0
     @Published public private(set) var errorMessage: String?
     @Published public private(set) var savedRecordingMetadata: RecordingMetadata?
+    @Published public private(set) var backupStatus: BackupStatus = .idle
     
     // MARK: - Private Properties
     
     private let recordingEngine: RecordingEngineProtocol
     private let sessionCoordinator: AudioSessionCoordinator
     private let repository: RecordingRepositoryProtocol
+    private var backupCoordinator: RecordingBackupCoordinator?
     private var cancellables = Set<AnyCancellable>()
     private var recordingURL: URL?
+    private var errorMessageTimer: Timer?
     
     // MARK: - Initialization
     
@@ -38,6 +41,7 @@ public final class RecordingViewModel: ObservableObject {
         self.repository = repository
         
         setupBindings()
+        setupBackupCoordinator()
     }
     
     // MARK: - Public Methods
@@ -56,14 +60,21 @@ public final class RecordingViewModel: ObservableObject {
             isPaused = false
             errorMessage = nil
             savedRecordingMetadata = nil
+            
+            // バックアップを開始
+            backupCoordinator?.startBackup(for: url)
+            backupStatus = .backingUp
         } catch {
-            errorMessage = error.localizedDescription
+            setErrorMessage(error.localizedDescription)
         }
     }
     
     /// 録音を停止
     public func stopRecording() async {
         do {
+            // バックアップを停止
+            backupCoordinator?.stopBackup()
+            
             let url = try await recordingEngine.stopRecording()
             recordingURL = url
             
@@ -73,8 +84,13 @@ public final class RecordingViewModel: ObservableObject {
             
             isRecording = false
             isPaused = false
+            backupStatus = .completed
+            
+            // バックアップをクリア（正常に保存されたため）
+            try? backupCoordinator?.clearAllBackups()
         } catch {
-            errorMessage = error.localizedDescription
+            setErrorMessage(error.localizedDescription)
+            backupStatus = .error(error)
         }
     }
     
@@ -83,8 +99,10 @@ public final class RecordingViewModel: ObservableObject {
         do {
             try recordingEngine.pauseRecording()
             isPaused = true
+            backupCoordinator?.stopBackup()
+            backupStatus = .paused
         } catch {
-            errorMessage = error.localizedDescription
+            setErrorMessage(error.localizedDescription)
         }
     }
     
@@ -93,9 +111,21 @@ public final class RecordingViewModel: ObservableObject {
         do {
             try recordingEngine.resumeRecording()
             isPaused = false
+            
+            // バックアップを再開
+            if let url = recordingURL {
+                backupCoordinator?.startBackup(for: url)
+                backupStatus = .backingUp
+            }
         } catch {
-            errorMessage = error.localizedDescription
+            setErrorMessage(error.localizedDescription)
         }
+    }
+    
+    /// クラッシュ復旧を試みる
+    /// - Returns: 復旧可能な録音ファイルのURL（存在しない場合はnil）
+    public func attemptRecovery() -> URL? {
+        return backupCoordinator?.attemptRecovery()
     }
     
     // MARK: - Private Methods
@@ -116,8 +146,9 @@ public final class RecordingViewModel: ObservableObject {
                 case .paused:
                     self.isPaused = true
                 case .error(let error):
-                    self.errorMessage = error.localizedDescription
+                    self.setErrorMessage(error.localizedDescription)
                     self.isRecording = false
+                    self.backupStatus = .error(error)
                 }
             }
             .store(in: &cancellables)
@@ -135,6 +166,62 @@ public final class RecordingViewModel: ObservableObject {
         recordingEngine.inputLevel
             .receive(on: DispatchQueue.main)
             .assign(to: &$inputLevel)
+        
+        // エラーメッセージの監視（自動クリア）
+        $errorMessage
+            .sink { [weak self] message in
+                guard let self = self else { return }
+                // 既存のタイマーをキャンセル
+                self.errorMessageTimer?.invalidate()
+                self.errorMessageTimer = nil
+                
+                // エラーメッセージが設定されたら、3秒後に自動的にクリア
+                if message != nil {
+                    let timer = Timer(timeInterval: 3.0, repeats: false) { [weak self] _ in
+                        Task { @MainActor in
+                            self?.errorMessage = nil
+                        }
+                    }
+                    RunLoop.main.add(timer, forMode: .common)
+                    self.errorMessageTimer = timer
+                }
+            }
+            .store(in: &cancellables)
+    }
+    
+    /// エラーメッセージを設定（自動クリアのタイマーも管理）
+    private func setErrorMessage(_ message: String?) {
+        errorMessage = message
+        // タイマーはsetupBindingsの$errorMessage監視で自動的に設定される
+    }
+    
+    private func setupBackupCoordinator() {
+        do {
+            backupCoordinator = try RecordingBackupCoordinator()
+            
+            // バックアップ状態の監視
+            backupCoordinator?.$lastBackupTime
+                .sink { [weak self] _ in
+                    guard let self = self else { return }
+                    if self.backupCoordinator?.backupCount ?? 0 > 0 {
+                        self.backupStatus = .backingUp
+                    }
+                }
+                .store(in: &cancellables)
+        } catch {
+            print("Failed to setup backup coordinator: \(error)")
+        }
     }
 }
+
+// MARK: - BackupStatus
+
+public enum BackupStatus {
+    case idle
+    case backingUp
+    case paused
+    case completed
+    case error(Error)
+}
+
 

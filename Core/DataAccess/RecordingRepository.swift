@@ -1,8 +1,9 @@
 import Foundation
 import Combine
+import AVFoundation
 
 /// 録音ファイルのリポジトリプロトコル
-public protocol RecordingRepositoryProtocol {
+public protocol RecordingRepositoryProtocol: Sendable {
     /// すべての録音ファイルを取得
     func getAllRecordings() async throws -> [RecordingMetadata]
     
@@ -18,7 +19,7 @@ public protocol RecordingRepositoryProtocol {
     /// 録音ファイルのURLを取得
     /// - Parameter id: 録音ID
     /// - Returns: ファイルのURL
-    func getRecordingURL(id: UUID) -> URL?
+    func getRecordingURL(id: UUID) async throws -> URL?
     
     /// 録音ファイルの総数を取得
     func getRecordingCount() async throws -> Int
@@ -105,8 +106,16 @@ public final class RecordingRepository: RecordingRepositoryProtocol {
         let fileAttributes = try FileManager.default.attributesOfItem(atPath: url.path)
         let fileSize = fileAttributes[.size] as? Int64 ?? 0
         
-        // 簡易的な時間取得（実際にはAVAssetを使用することを推奨）
-        let duration: TimeInterval = 0.0 // TODO: 実際のファイルから取得
+        // AVAssetを使用して実際のdurationを取得
+        let asset = AVAsset(url: url)
+        let duration: TimeInterval
+        do {
+            let durationValue = try await asset.load(.duration)
+            duration = CMTimeGetSeconds(durationValue)
+        } catch {
+            // durationが取得できない場合は0.0を使用
+            duration = 0.0
+        }
         
         guard currentDuration + duration <= maxTotalDuration else {
             throw RepositoryError.maxDurationReached
@@ -151,15 +160,20 @@ public final class RecordingRepository: RecordingRepositoryProtocol {
         try await saveMetadata(allRecordings)
     }
     
-    public func getRecordingURL(id: UUID) -> URL? {
-        // メタデータを同期的に読み込む（簡易実装）
-        guard let data = try? Data(contentsOf: metadataFileURL),
-              let metadata = try? JSONDecoder().decode([RecordingMetadata].self, from: data),
-              let recording = metadata.first(where: { $0.id == id }) else {
+    public func getRecordingURL(id: UUID) async throws -> URL? {
+        let metadata = try await getAllRecordings()
+        guard let recording = metadata.first(where: { $0.id == id }) else {
             return nil
         }
         
-        return recordingsDirectory.appendingPathComponent(recording.fileName)
+        let fileURL = recordingsDirectory.appendingPathComponent(recording.fileName)
+        
+        // ファイルの存在確認
+        guard FileManager.default.fileExists(atPath: fileURL.path) else {
+            throw RepositoryError.fileNotFound
+        }
+        
+        return fileURL
     }
     
     public func getRecordingCount() async throws -> Int {

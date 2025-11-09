@@ -3,7 +3,8 @@ import Combine
 import Foundation
 
 /// 録音エンジンのプロトコル
-public protocol RecordingEngineProtocol {
+@MainActor
+public protocol RecordingEngineProtocol: Sendable {
     /// 録音状態のストリーム
     var recordingState: AnyPublisher<RecordingState, Never> { get }
     
@@ -30,12 +31,23 @@ public protocol RecordingEngineProtocol {
 }
 
 /// 録音状態
-public enum RecordingState {
+public enum RecordingState: Equatable {
     case idle
     case recording
     case paused
     case stopped
     case error(Error)
+    
+    public static func == (lhs: RecordingState, rhs: RecordingState) -> Bool {
+        switch (lhs, rhs) {
+        case (.idle, .idle), (.recording, .recording), (.paused, .paused), (.stopped, .stopped):
+            return true
+        case (.error(let lhsError), .error(let rhsError)):
+            return lhsError.localizedDescription == rhsError.localizedDescription
+        default:
+            return false
+        }
+    }
 }
 
 /// AVAudioRecorderベースの録音エンジン実装
@@ -158,12 +170,16 @@ public final class RecordingEngine: NSObject, RecordingEngineProtocol {
     private func startMonitoring() {
         // レベル監視
         levelTimer = Timer.scheduledTimer(withTimeInterval: 0.1, repeats: true) { [weak self] _ in
-            self?.updateInputLevel()
+            Task { @MainActor in
+                self?.updateInputLevel()
+            }
         }
         
         // 時間監視
         durationTimer = Timer.scheduledTimer(withTimeInterval: 0.1, repeats: true) { [weak self] _ in
-            self?.updateDuration()
+            Task { @MainActor in
+                self?.updateDuration()
+            }
         }
     }
     

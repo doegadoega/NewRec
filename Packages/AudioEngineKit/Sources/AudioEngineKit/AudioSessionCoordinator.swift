@@ -5,7 +5,7 @@ import Foundation
 /// AVAudioSessionのライフサイクルと割り込み管理を担当するコーディネーター
 /// iOS 18.5以降の追加APIにも対応
 @MainActor
-public final class AudioSessionCoordinator {
+public final class AudioSessionCoordinator: ObservableObject {
     
     // MARK: - Published Properties
     
@@ -57,7 +57,7 @@ public final class AudioSessionCoordinator {
         try audioSession.setCategory(
             .playAndRecord,
             mode: .default,
-            options: [.defaultToSpeaker, .allowBluetooth]
+            options: [.defaultToSpeaker, .allowBluetoothHFP]
         )
         try audioSession.setActive(true)
         sessionState = .playAndRecord
@@ -171,8 +171,6 @@ public enum AudioRoute {
             self = .airPlay
         case .usbAudio:
             self = .usb
-        case .hdmi:
-            self = .hdmi
         default:
             self = .unknown
         }

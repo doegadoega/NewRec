@@ -4,6 +4,7 @@ import SwiftUI
 /// 録音画面のView（ワイヤーフレーム）
 public struct RecordingView: View {
     @StateObject private var viewModel: RecordingViewModel
+    @State private var alertMessage: String? = nil
     
     public init(
         recordingEngine: RecordingEngineProtocol,
@@ -44,9 +45,15 @@ public struct RecordingView: View {
             Spacer()
         }
         .padding()
-        .alert("エラー", isPresented: .constant(viewModel.errorMessage != nil)) {
+        .alert("エラー", isPresented: Binding(
+            get: { viewModel.errorMessage != nil },
+            set: { _ in
+                // ViewModel側で自動的にクリアされるため、ここでは何もしない
+                // ユーザーがアラートを閉じた場合も、ViewModelのタイマーで自動的にクリアされる
+            }
+        )) {
             Button("OK") {
-                viewModel.errorMessage = nil
+                // ViewModel側で自動的にクリアされるため、ここでは何もしない
             }
         } message: {
             if let errorMessage = viewModel.errorMessage {
@@ -139,4 +146,3 @@ private struct RecordingButton: View {
         }
     }
 }
-

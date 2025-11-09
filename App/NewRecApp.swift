@@ -8,13 +8,25 @@ import SwiftUI
 struct NewRecApp: App {
     @StateObject private var sessionCoordinator = AudioSessionCoordinator()
     private let repository: RecordingRepositoryProtocol
+    @State private var recoveredRecordingURL: URL?
+    @State private var showingRecoveryAlert = false
     
     init() {
-        // リポジトリの初期化（エラーハンドリングが必要な場合は適切に処理）
+        // リポジトリの初期化
         do {
             self.repository = try RecordingRepository()
         } catch {
-            fatalError("Failed to initialize RecordingRepository: \(error)")
+            // 本番環境ではfatalErrorを避け、適切なエラーハンドリングを実装
+            // 現時点ではログに記録し、フォールバック処理を試みる
+            debugPrint("Failed to initialize RecordingRepository: \(error)")
+            // フォールバック: 一時的なディレクトリを使用
+            do {
+                let tempDir = FileManager.default.temporaryDirectory.appendingPathComponent("NewRecFallback")
+                self.repository = try RecordingRepository(recordingsDirectory: tempDir)
+            } catch {
+                // これも失敗した場合は、アプリ起動を続行できないためfatalError
+                fatalError("Failed to initialize RecordingRepository with fallback: \(error)")
+            }
         }
     }
     
@@ -24,6 +36,56 @@ struct NewRecApp: App {
                 sessionCoordinator: sessionCoordinator,
                 repository: repository
             )
+            .alert("復旧可能な録音が見つかりました", isPresented: $showingRecoveryAlert) {
+                Button("復旧する") {
+                    if let url = recoveredRecordingURL {
+                        Task {
+                            await recoverRecording(url: url)
+                        }
+                    }
+                }
+                Button("破棄する", role: .destructive) {
+                    recoveredRecordingURL = nil
+                }
+            } message: {
+                Text("前回のセッションで録音が中断されました。復旧しますか？")
+            }
+            .task {
+                await attemptCrashRecovery()
+            }
+        }
+    }
+    
+    // MARK: - Private Methods
+    
+    @MainActor
+    private func attemptCrashRecovery() async {
+        do {
+            let backupCoordinator = try RecordingBackupCoordinator()
+            if let recoveredURL = backupCoordinator.attemptRecovery() {
+                recoveredRecordingURL = recoveredURL
+                showingRecoveryAlert = true
+            }
+        } catch {
+            // 復旧に失敗した場合は無視
+            debugPrint("Recovery attempt failed: \(error)")
+        }
+    }
+    
+    @MainActor
+    private func recoverRecording(url: URL) async {
+        do {
+            // リポジトリに保存
+            let metadata = try await repository.saveRecording(from: url)
+            print("Recording recovered: \(metadata.fileName)")
+            
+            // バックアップをクリア
+            let backupCoordinator = try RecordingBackupCoordinator()
+            try backupCoordinator.clearAllBackups()
+            
+            recoveredRecordingURL = nil
+        } catch {
+            debugPrint("Recovery failed: \(error)")
         }
     }
 }
@@ -75,10 +137,7 @@ struct LibraryTab: View {
     let repository: RecordingRepositoryProtocol
     
     var body: some View {
-        NavigationView {
-            Text("ライブラリ（実装予定）")
-                .navigationTitle("ライブラリ")
-        }
+        LibraryView(repository: repository)
     }
 }
 

@@ -1,0 +1,25 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.DS_Store": true,
+        "**/build": true,
+        "**/DerivedData": true
+    },
+    "files.associations": {
+        "*.swift": "swift"
+    },
+    "swift.path": "/usr/bin/swift",
+    "swift.sourcekit-lsp.serverPath": "/usr/bin/sourcekit-lsp",
+    "[swift]": {
+        "editor.defaultFormatter": "vscode.swift-format",
+        "editor.formatOnSave": true,
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+    },
+    "files.watcherExclude": {
+        "**/build/**": true,
+        "**/DerivedData/**": true,
+        "**/.build/**": true
+    }
+}
+

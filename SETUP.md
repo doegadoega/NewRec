@@ -47,6 +47,16 @@
 - Deployment Target: iOS 18.5
 - Swift Language Version: Swift 6
 
+## Cursor/VSCodeでの開発環境
+
+**重要**: CursorまたはVSCodeを使用して開発する場合は、[`.vscode/CURSOR_SETUP.md`](.vscode/CURSOR_SETUP.md)を参照してください。
+
+主な設定：
+- `.vscode/launch.json`: デバッガー設定
+- `.vscode/settings.json`: エディタ設定
+- Sweetpad拡張機能: Xcodeプロジェクトのビルド・実行
+- Xcode Build Server: SourceKit-LSPの統合
+
 ## 開発フロー
 
 ### Phase 1の実装状況
@@ -82,4 +92,5 @@
 - [並列開発マスタープラン](docs/parallel_plan.md)
 - [アーキテクチャ概要](docs/architecture_overview.md)
 - [Phase 1 Issue一覧](docs/issues_phase1.md)
+- [Cursor設定ガイド](.vscode/CURSOR_SETUP.md)
 

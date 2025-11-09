@@ -4,6 +4,7 @@ import Foundation
 import AudioEngineKit
 
 /// 再生エンジンのプロトコル
+@MainActor
 public protocol PlaybackEngineProtocol {
     /// 再生状態のストリーム
     var playbackState: AnyPublisher<PlaybackState, Never> { get }
@@ -46,7 +47,7 @@ public enum PlaybackState {
 
 /// AVPlayerベースの再生エンジン実装
 @MainActor
-public final class PlaybackEngine: NSObject, PlaybackEngineProtocol {
+public final class PlaybackEngine: NSObject, PlaybackEngineProtocol, ObservableObject {
     
     // MARK: - Published Properties
     
@@ -176,9 +177,14 @@ public final class PlaybackEngine: NSObject, PlaybackEngineProtocol {
     
     private func updateDuration() async {
         guard let player = player else { return }
-        let duration = await player.currentItem?.asset.load(.duration)
-        if let duration = duration {
-            self.duration = CMTimeGetSeconds(duration)
+        do {
+            let duration = try await player.currentItem?.asset.load(.duration)
+            if let duration = duration {
+                self.duration = CMTimeGetSeconds(duration)
+            }
+        } catch {
+            // エラーは無視（durationが取得できない場合）
+            print("Failed to load duration: \(error)")
         }
     }
     
